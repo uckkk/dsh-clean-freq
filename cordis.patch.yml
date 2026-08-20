@@ -1,0 +1,3 @@
+- insert:
+    - id: clean-freq
+      name: 'dsh-clean-freq'
